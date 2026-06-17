@@ -1,0 +1,281 @@
+{
+  "tables": [
+    {
+      "id": "T1",
+      "label": "Table 1",
+      "seats": 2
+    },
+    {
+      "id": "T2",
+      "label": "Table 2",
+      "seats": 2
+    },
+    {
+      "id": "T3",
+      "label": "Table 3",
+      "seats": 4
+    },
+    {
+      "id": "T4",
+      "label": "Table 4",
+      "seats": 4
+    },
+    {
+      "id": "T5",
+      "label": "Table 5",
+      "seats": 4
+    },
+    {
+      "id": "T6",
+      "label": "Table 6",
+      "seats": 6
+    },
+    {
+      "id": "T7",
+      "label": "Table 7",
+      "seats": 6
+    },
+    {
+      "id": "T8",
+      "label": "Table 8",
+      "seats": 8
+    }
+  ],
+  "timeSlots": [
+    "09:00 AM",
+    "12:00 PM",
+    "03:00 PM",
+    "06:00 PM",
+    "08:00 PM"
+  ],
+  "customers": [
+    {
+      "id": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "createdAt": "2026-06-17T09:19:14.410Z",
+      "updatedAt": "2026-06-17T09:19:14.410Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "DD-1781688405780",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 4,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T7",
+      "tableLabel": "Table 7",
+      "tableSeats": 6,
+      "createdAt": "2026-06-17T09:26:45.780Z",
+      "updatedAt": "2026-06-17T09:26:45.780Z"
+    },
+    {
+      "id": "DD-1781688392919",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 2,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T5",
+      "tableLabel": "Table 5",
+      "tableSeats": 4,
+      "createdAt": "2026-06-17T09:26:32.919Z",
+      "updatedAt": "2026-06-17T09:26:32.919Z"
+    },
+    {
+      "id": "DD-1781688380226",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 2,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T4",
+      "tableLabel": "Table 4",
+      "tableSeats": 4,
+      "createdAt": "2026-06-17T09:26:20.226Z",
+      "updatedAt": "2026-06-17T09:26:20.226Z"
+    },
+    {
+      "id": "DD-1781688369668",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 5,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T6",
+      "tableLabel": "Table 6",
+      "tableSeats": 6,
+      "createdAt": "2026-06-17T09:26:09.668Z",
+      "updatedAt": "2026-06-17T09:26:09.668Z"
+    },
+    {
+      "id": "DD-1781688354021",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 4,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T3",
+      "tableLabel": "Table 3",
+      "tableSeats": 4,
+      "createdAt": "2026-06-17T09:25:54.021Z",
+      "updatedAt": "2026-06-17T09:25:54.021Z"
+    },
+    {
+      "id": "DD-1781688337211",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 8,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T8",
+      "tableLabel": "Table 8",
+      "tableSeats": 8,
+      "createdAt": "2026-06-17T09:25:37.211Z",
+      "updatedAt": "2026-06-17T09:25:37.211Z"
+    },
+    {
+      "id": "DD-1781688251966",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 2,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T2",
+      "tableLabel": "Table 2",
+      "tableSeats": 2,
+      "createdAt": "2026-06-17T09:24:11.966Z",
+      "updatedAt": "2026-06-17T09:24:11.966Z"
+    },
+    {
+      "id": "DD-1781687968766",
+      "customerId": "CUS-1781687954410",
+      "name": "Pratham",
+      "phone": "7796597588",
+      "guests": 2,
+      "date": "2026-06-17",
+      "time": "09:00 AM",
+      "requests": "",
+      "status": "Pending",
+      "tableId": "T1",
+      "tableLabel": "Table 1",
+      "tableSeats": 2,
+      "createdAt": "2026-06-17T09:19:28.766Z",
+      "updatedAt": "2026-06-17T09:19:28.766Z"
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "AUD-1781688405780-cef3ab",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688405780",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T7"
+      },
+      "createdAt": "2026-06-17T09:26:45.780Z"
+    },
+    {
+      "id": "AUD-1781688392919-933f8f",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688392919",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T5"
+      },
+      "createdAt": "2026-06-17T09:26:32.919Z"
+    },
+    {
+      "id": "AUD-1781688380226-ba0420",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688380226",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T4"
+      },
+      "createdAt": "2026-06-17T09:26:20.226Z"
+    },
+    {
+      "id": "AUD-1781688369668-fdae12",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688369668",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T6"
+      },
+      "createdAt": "2026-06-17T09:26:09.668Z"
+    },
+    {
+      "id": "AUD-1781688354021-70ea94",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688354021",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T3"
+      },
+      "createdAt": "2026-06-17T09:25:54.021Z"
+    },
+    {
+      "id": "AUD-1781688337211-aae5e7",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688337211",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T8"
+      },
+      "createdAt": "2026-06-17T09:25:37.211Z"
+    },
+    {
+      "id": "AUD-1781688251966-c8c911",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781688251966",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T2"
+      },
+      "createdAt": "2026-06-17T09:24:11.966Z"
+    },
+    {
+      "id": "AUD-1781687968766-e02c21",
+      "action": "booking.created",
+      "details": {
+        "bookingId": "DD-1781687968766",
+        "customerId": "CUS-1781687954410",
+        "tableId": "T1"
+      },
+      "createdAt": "2026-06-17T09:19:28.766Z"
+    },
+    {
+      "id": "AUD-1781687954410-8c0df6",
+      "action": "customer.created",
+      "details": {
+        "customerId": "CUS-1781687954410",
+        "phone": "7796597588"
+      },
+      "createdAt": "2026-06-17T09:19:14.410Z"
+    }
+  ]
+}

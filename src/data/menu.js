@@ -1,0 +1,102 @@
+export const menu = {
+  waffles: [
+    { name: 'Belgian Dark', price: 'Rs. 130' },
+    { name: 'Belgian Milk', price: 'Rs. 130' },
+    { name: 'Belgian White', price: 'Rs. 130' },
+    { name: 'Triple Chocolate', price: 'Rs. 150' },
+    { name: 'Chocochips', price: 'Rs. 150' },
+    { name: 'Red Velvet', price: 'Rs. 150' },
+    { name: 'Crunchy KitKat', price: 'Rs. 150' },
+    { name: 'Cookie & Cream', price: 'Rs. 160' },
+    { name: 'Lotus Biscoff', price: 'Rs. 180' },
+    { name: 'Blueberry', price: 'Rs. 160' },
+    { name: 'Nutella', price: 'Rs. 180' },
+    { name: 'Pista Kunafa', price: 'Rs. 200' },
+    { name: 'Rocher Rush', price: 'Rs. 200' },
+    { name: 'Nutella Strawberry', price: 'Rs. 220' },
+  ],
+
+  cheesecakes: [
+    { name: 'Triple Chocolate', price: 'Rs. 160' },
+    { name: 'Blueberry', price: 'Rs. 160' },
+    { name: 'Lotus Biscoff', price: 'Rs. 180' },
+    { name: 'Nutella', price: 'Rs. 180' },
+    { name: 'Ferrero Rocher', price: 'Rs. 200' },
+    { name: 'Nutella Strawberry', price: 'Rs. 200' },
+  ],
+
+  cookieza: [
+    { name: 'Milk Chocolate', price: 'Rs. 130' },
+    { name: 'Dark Chocolate', price: 'Rs. 130' },
+    { name: 'Lotus Biscoff', price: 'Rs. 150' },
+    { name: 'Nutella', price: 'Rs. 150' },
+  ],
+
+  brownies: [
+    { name: 'Milk Chocolate', price: 'Rs. 110' },
+    { name: 'Dark Chocolate', price: 'Rs. 110' },
+    { name: 'Almond', price: 'Rs. 120' },
+    { name: 'Walnut', price: 'Rs. 120' },
+    { name: 'Lotus Biscoff', price: 'Rs. 140' },
+    { name: 'Pista Kunafa Brownie', price: 'Rs. 140' },
+    { name: 'Brownie with Ice Cream', price: 'Rs. 150' },
+    { name: 'Brownie Sundae', price: 'Rs. 160' },
+    { name: 'Sizzling Brownie', price: 'Rs. 200' },
+  ],
+
+  pancakes: [
+    { name: 'Dark Galaxy', price: 'Rs. 110' },
+    { name: 'Milky Way', price: 'Rs. 110' },
+    { name: 'Oreo Obsession', price: 'Rs. 120' },
+    { name: 'Double Twist', price: 'Rs. 120' },
+    { name: 'Chocolate Volcano', price: 'Rs. 130' },
+    { name: 'Crunchy KitKat', price: 'Rs. 130' },
+    { name: 'Nutella Forever', price: 'Rs. 140' },
+  ],
+
+  frappes: [
+    { name: 'Cold Coffee', price: 'Rs. 100' },
+    { name: 'Hazelnut Coffee', price: 'Rs. 120' },
+    { name: 'Mango', price: 'Rs. 120' },
+    { name: 'Strawberry', price: 'Rs. 120' },
+    { name: 'Chocochips', price: 'Rs. 120' },
+    { name: 'Cookie & Cream', price: 'Rs. 120' },
+    { name: 'KitKat', price: 'Rs. 140' },
+    { name: 'Lotus Biscoff', price: 'Rs. 140' },
+    { name: 'Nutella', price: 'Rs. 140' },
+    { name: 'Choco Brownie', price: 'Rs. 160' },
+  ],
+
+  bobaChills: [
+    { name: 'Blue Lagoon', price: 'Rs. 100' },
+    { name: 'Kacchi Keri', price: 'Rs. 100' },
+    { name: 'Peru Masala', price: 'Rs. 100' },
+    { name: 'Strawberry', price: 'Rs. 100' },
+    { name: 'Kiwi', price: 'Rs. 100' },
+    { name: 'Litchi', price: 'Rs. 100' },
+  ],
+
+  munchBites: [
+    { name: 'Vegetable Sandwich', price: 'Rs. 60' },
+    { name: 'Veg Cheese Sandwich', price: 'Rs. 90' },
+    { name: 'Toast Sandwich', price: 'Rs. 90' },
+    { name: 'Cheese Toast Sandwich', price: 'Rs. 120' },
+    { name: 'Grill Sandwich', price: 'Rs. 100' },
+    { name: 'Cheese Grill Sandwich', price: 'Rs. 130' },
+    { name: 'Chocolate Sandwich', price: 'Rs. 120' },
+    { name: 'Ultimate Loaded Nachos', price: 'Rs. 120' },
+    { name: 'Ultimate Loaded Cheesy Nachos', price: 'Rs. 150' },
+    { name: 'Plain Fries', price: 'Rs. 80' },
+    { name: 'Peri Peri Fries', price: 'Rs. 100' },
+    { name: 'Cheesy Peri Peri Fries', price: 'Rs. 140' },
+    { name: 'Cheesy Loaded Fries', price: 'Rs. 120' },
+  ],
+
+  coldCoco: [
+    { name: 'Classic Coco', price: 'Rs. 100' },
+    { name: 'KitKat Coco', price: 'Rs. 100' },
+    { name: 'Oreo Coco', price: 'Rs. 100' },
+    { name: 'Brownie Coco', price: 'Rs. 120' },
+    { name: 'Coco with Ice Cream', price: 'Rs. 120' },
+  ],
+}
